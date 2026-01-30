@@ -14,8 +14,6 @@ import {
   MessageCircle,
   Star,
   Target,
-  Users,
-  Coffee,
   Zap,
   Globe,
   Terminal,
@@ -849,15 +847,28 @@ const slides = [
       <div className="flex flex-col items-center justify-center h-full text-white p-8">
         <h2 className="text-3xl font-bold mb-8">Let's Connect! 🤝</h2>
         <div className="space-y-4">
-          <a href="https://www.linkedin.com/in/mohit-sojitra/" target="_blank" rel="noopener noreferrer" className="bg-blue-600 rounded-xl px-8 py-4 flex items-center gap-4 hover:bg-blue-500 transition-colors">
+          <a
+            href="https://www.linkedin.com/in/mohit-sojitra/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="bg-blue-600 rounded-xl px-8 py-4 flex items-center gap-4 hover:bg-blue-500 transition-colors"
+          >
             <Linkedin className="w-6 h-6" />
             <span>@mohit-sojitra</span>
           </a>
-          <a href="https://github.com/MohitSojitra" target="_blank" rel="noopener noreferrer" className="bg-gray-700 rounded-xl px-8 py-4 flex items-center gap-4 hover:bg-gray-600 transition-colors">
+          <a
+            href="https://github.com/MohitSojitra"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="bg-gray-700 rounded-xl px-8 py-4 flex items-center gap-4 hover:bg-gray-600 transition-colors"
+          >
             <Github className="w-6 h-6" />
             <span>@MohitSojitra</span>
           </a>
-          <a href="mailto:mohitsojitra0@gmail.com" className="bg-red-600 rounded-xl px-8 py-4 flex items-center gap-4 hover:bg-red-500 transition-colors">
+          <a
+            href="mailto:mohitsojitra0@gmail.com"
+            className="bg-red-600 rounded-xl px-8 py-4 flex items-center gap-4 hover:bg-red-500 transition-colors"
+          >
             <Mail className="w-6 h-6" />
             <span>mohitsojitra0@gmail.com</span>
           </a>
